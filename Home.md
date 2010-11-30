@@ -1,1 +1,1 @@
-[[PHP Examples|PHP]]
+[[Examples]]
