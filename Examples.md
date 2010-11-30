@@ -1,4 +1,7 @@
-# PHP
+# Code Examples
+
+## Streaming API
+### PHP
 ```php
      <?php
      error_reporting(E_ALL);
