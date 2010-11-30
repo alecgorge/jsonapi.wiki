@@ -62,7 +62,7 @@ $args = ARRAY of args if needed
     <th>Source</th>
     <th>Date</th>
     <?php
-    $f = fopen("http://mc.acemonstertoys.org:20059/api/subscribe?source=chat&username=admin&password=test","r");
+    $f = fopen("http://example.com:20059/api/subscribe?source=chat&username=admin&password=test","r");
     ob_end_flush();
     while(!feof($f)) {
     $output = fread($f,8192);
