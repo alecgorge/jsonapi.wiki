@@ -25,6 +25,7 @@ $args = ARRAY of args if needed
      	$arguments = "";
      } else {
      $arguments = "";
+     // consider using array_map() and implode() to make this *much* faster
      foreach($args as $arg) {
      	$arguments .= rawurlencode ('"'.$arg.'"');
      }
