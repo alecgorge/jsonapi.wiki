@@ -1,4 +1,43 @@
 # Code Examples
+## Standard API
+### PHP
+Use the jsonAPI function to make quick and easy API calls.
+
+Example variables:
+
+$url = http://example.com
+
+$port = 20059
+
+$username = admin
+
+$password = test
+
+$method = player.getPlayerInfo
+
+$args = ARRAY of args if needed
+
+```php
+     <?php
+     function jsonAPI($url,$port,$username,$password,$method,$args) {
+     urlencode($method);
+     if(!isset($args)) {
+     	$arguments = "";
+     } else {
+     $arguments = "";
+     foreach($args as $arg) {
+     	$arguments .= urlencode('"'.$arg.'"');
+     }
+     }
+     $content = file_get_contents($url.":".$port."/api/call?username=".$username."&password=".$password."&method=".$method."&args=%5B".$arguments."%5D");
+     return json_decode($content,true);
+     }
+     $output = jsonAPI("http://example.com","20059","admin","test","player.getPlayerInfo",array("albill"));
+     foreach($output['success'] as $key => $value) {
+     	echo $key." is set to ".$value."<br />";
+     } 
+     ?>
+```
 
 ## Streaming API
 ### PHP
