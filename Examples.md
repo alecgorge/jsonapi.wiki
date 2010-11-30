@@ -42,14 +42,39 @@ $args = ARRAY of args if needed
 ## Streaming API
 ### PHP
 ```php
-     <?php
-     error_reporting(E_ALL);
-     $f = fopen("http://example.com:20059/api/subscribe?source=chat&username=admin&password=test","r"); 
-     while(!feof($f)) {
-       $output = fread($f,8192);
-       $arr = json_decode($output,true);
-       echo $arr['data']['player']." said ".$arr['data']['message']." in ".$arr['source']."\n";
-     }
-     fclose($f);
-     ?>
+        <?php
+    header('Content-type: text/html');
+    echo "<!--";
+    for($i=0;$i<1000;$i++) {
+    echo "          ";
+    }
+    echo "-->";
+    flush();
+    ?>
+    <html>
+    <head>
+    <title>Chat</title>
+    </head>
+    <body>
+    <table>
+    <th>Player</th>
+    <th>Message</th>
+    <th>Source</th>
+    <th>Date</th>
+    <?php
+    $f = fopen("http://mc.acemonstertoys.org:20059/api/subscribe?source=chat&username=admin&password=test","r");
+    ob_end_flush();
+    while(!feof($f)) {
+    $output = fread($f,8192);
+    $arr = json_decode($output,true);
+    echo "<tr>";
+    echo "<td>".$arr['data']['player']."</td><td>".$arr['data']['message']."</td><td>".$arr['source']."</td><td>".date('r')."</td><br>\n";
+    echo "</tr>";
+    flush();
+    }
+    fclose($f);
+    ?>
+    </table>
+    </body>
+    </html>
 ```
