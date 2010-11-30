@@ -26,7 +26,7 @@ $args = ARRAY of args if needed
      } else {
      $arguments = "";
      foreach($args as $arg) {
-     	$arguments .= urlencode('"'.$arg.'"');
+     	$arguments .= rawurlencode ('"'.$arg.'"');
      }
      }
      $content = file_get_contents($url.":".$port."/api/call?username=".$username."&password=".$password."&method=".$method."&args=%5B".$arguments."%5D");
