@@ -1,4 +1,5 @@
 # Code Examples
+# COMPLETELY OUTDATED DO NOT USE
 ## Standard API
 ### PHP
 Use the jsonAPI function to make quick and easy API calls.
