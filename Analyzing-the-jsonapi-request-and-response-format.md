@@ -30,7 +30,7 @@ All requests for JSONAPI fall into one of three categories. These categories are
 * An invalid request
 
 ###Standard API request
-A standard API request is one where a request is made for data, and the data is immediately returned. Examples of standard API methods are `[getPlayerLimit](http://ramblingwood.com/minecraft/jsonapi/apidocs/#Server.getMaxPlayers%28%29)` and `[getServerVersion](http://ramblingwood.com/minecraft/jsonapi/apidocs/#Server.getVersion%28%29)`.
+A standard API request is one where a request is made for data, and the data is immediately returned. Examples of standard API methods are [`getPlayerLimit`](http://ramblingwood.com/minecraft/jsonapi/apidocs/#Server.getMaxPlayers%28%29) and [`getServerVersion`](http://ramblingwood.com/minecraft/jsonapi/apidocs/#Server.getVersion%28%29).
 
 A standard API request looks like this:
 
