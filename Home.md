@@ -5,12 +5,12 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 [[Analyzing the JSONAPI request and response format]].
 
 ##Guides
-* [How to use the standard API over HTTP][std-http]
-* [How to use the standard API over a socket connection][std-socket]
-* [How to use the stream API over HTTP][stream-http]
-* [How to use the stream API over a socket connection][stream-socket]
+* [[How to use the standard API over HTTP]]
+* [[How to use the standard API over a socket connection]]
+* [[How to use the stream API over HTTP]]
+* [[How to use the stream API over a socket connection]]
 
 ##Documentation
-* [Analyzing the JSONAPI request and response format][format-analysis]
+* [[Analyzing the JSONAPI request and response format]]
 * [List of standard API methods](http://ramblingwood.com/minecraft/jsonapi/apidocs/)
 * [Documentation for the PHP SDK](http://ramblingwood.com/minecraft/jsonapi/phpsdkdocs/)
