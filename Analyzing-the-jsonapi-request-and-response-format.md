@@ -44,6 +44,9 @@ Every thing in curly braces in that URL is something you will need to change for
 
 You can use standard API requests in both a HTTP request and an open socket connection. See [[How to use the standard API over HTTP]] and [[How to use the standard API over a socket connection]] for more information.
 
+###Multiple API request
+Exactly the same as a standard API request, but `method` is a JSON-encoded array of method names and `args` is a JSON-encoded array of arrays. Don't forget properly encoded both.
+
 ###Stream API request
 A stream API request is one where a request is made to "subscribe" to a particular data source, and as new data is found on the server, another response line is sent back to the client.
 
@@ -57,3 +60,6 @@ Every thing in curly braces in that URL is something you will need to change for
 * `{key}` is a valid key for this method. (see above for more information on keys).
 
 You can use stream API requests in both a HTTP request and an open socket connection. See [[How to use the stream API over HTTP]] and [[How to use the stream API over a socket connection]] for more information.
+
+###An invalid request
+An invalid request does not fulfill any of the other request types.
