@@ -9,6 +9,7 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 * [[How-to-use-the-standard-api-over-a-socket-connection]]
 * [[How-to-use-the-stream-api-over-http]]
 * [[How-to-use-the-stream-api-over-a-socket-connection]]
+* [[How-to-create-custom-api-methods]]
 
 ##Documentation
 * [[Analyzing-the-jsonapi-request-and-response-format]]
