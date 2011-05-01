@@ -14,7 +14,7 @@ In both cases:
 
 * `username` needs to be a valid username that is in the server's `JSONAPIAuthentication.txt` in the `plugins/JSONAPI/` folder.
 * `methodNameOrSourceName` is the name of the method that you are trying to call. It can also be the name of the data source you are trying to subscribe to in the stream API.
-* `passowrd` is the corresponding password to `username`.
+* `password` is the corresponding password to `username`.
 * `salt` is the salt set in the server's `JSONAPI.properties` in the `plugins/JSONAPI` folder.
 
 This format means that there is a different key for each different API method.
