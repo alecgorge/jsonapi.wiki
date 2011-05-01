@@ -22,7 +22,7 @@ array(3) {
 }
 ```
 
-# Call multiple methods at the same time
+## Call multiple methods at the same time
 You can call multiple methods at the same time and get the results all at once. If you need to fetch a lot of data from the server, this can cut down the number of requests you need to make.
 
 PHP:
