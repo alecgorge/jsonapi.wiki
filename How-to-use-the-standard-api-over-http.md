@@ -1,3 +1,6 @@
+## Docs for SDK used
+The PHP SDK is used in this example. Documentation is available here: http://ramblingwood.com/minecraft/jsonapi/phpsdkdocs/jsonapi/jsonapi.html
+
 ## Simple demo
 PHP:
 ```html+php
