@@ -12,6 +12,7 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 * [[How-to-create-custom-api-methods]]
 
 ##Documentation
+* [[Stream-sources]]
 * [[Analyzing-the-jsonapi-request-and-response-format]]
 * [List of standard API methods](http://ramblingwood.com/minecraft/jsonapi/apidocs/)
 * [Documentation for the PHP SDK](http://ramblingwood.com/minecraft/jsonapi/phpsdkdocs/)
