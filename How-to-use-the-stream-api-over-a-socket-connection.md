@@ -27,7 +27,7 @@ tcp_connection.write("/api/subscribe/?source={sourceName}&key={key}")
 
 Say you subscribe to the "console" source (to view more information on the different kinds of stream sources, visit [[Stream-sources]]). The last 50 lines that fall under that event will be sent to you as soon as you subscribe. This is so you can view a history in addition to real-time events. Everytime something is printed to the console, a line will be written to the TCP socket as a JSON message.
 
-You can also stream over HTTP, but you can only make 1 stream subscription. To see a very simple example try this (the output will be the same on a TCP socket, the key generated is for the username "admin", the password "demo" and a salt of ""):
+You can also stream over HTTP, but you can only make 1 stream subscription. To see a very simple example try this (the output will be the same on a TCP socket, the key generated is for the username "admin", the password "demo" and a salt of "". *Also notice that the port is 20059, not 20060 because this is on the HTTP server not the socket server*):
 
 ```text
 $ curl -i "http://localhost:20059/api/subscribe?source=console&key=ebe26c33022316dc838c4320aee154cc8bdd611d78727090bebe38bd8f4aadc7"
@@ -36,8 +36,8 @@ HTTP/1.0 200 OK
 Content-Type: text/plain
 Date: Tue, 3 May 2011 23:31:35 GMT
 
-{"result":"success","source":"console","success":{"time":1304479894,"line":"2011-05-03 19:31:34 [INFO] Done (0.066s)! For help, type \"help\" or \"?\"\n"}}
-{"result":"success","source":"console","success":{"time":1304479898,"line":"2011-05-03 19:31:38 [INFO] Unknown console command. Type \"help\" for help.\n"}}
+{"result":"success","source":"console","success":{"time":1304479894,"line":"2011-05-03 19:31:34 [INFO] Done (0.066s)! For help, type \\"help\\" or \\"?\\"\n"}}
+{"result":"success","source":"console","success":{"time":1304479898,"line":"2011-05-03 19:31:38 [INFO] Unknown console command. Type \\"help\\" for help.\n"}}
 {"result":"success","source":"console","success":{"time":1304479900,"line":"2011-05-03 19:31:40 [INFO] To run the server without a gui, start it like this:\n"}}
 {"result":"success","source":"console","success":{"time":1304479900,"line":"2011-05-03 19:31:40 [INFO]    java -Xmx1024M -Xms1024M -jar minecraft_server.jar nogui\n"}}
 {"result":"success","source":"console","success":{"time":1304479900,"line":"2011-05-03 19:31:40 [INFO] Console commands:\n"}}
