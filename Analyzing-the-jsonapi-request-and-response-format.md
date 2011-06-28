@@ -22,7 +22,7 @@ This format means that there is a different key for each different API method.
 When you have multiple username and password combinations, that means that there can be more than one valid key.
 
 ##Requests
-All requests for JSONAPI fall into one of three categories. These categories are:
+All requests for JSONAPI fall into one of four categories. These categories are:
 
 * A standard API request
 * A multiple API request
