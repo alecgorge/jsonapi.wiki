@@ -19,5 +19,6 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 
 ##For other plugin developers
 You can integrate your plugin with JSONAPI! You can provide new streams and new API methods if JSONAPI is installed!
+
 * [[Integration-guide-for-streams]]
 * [[Integration-guide-for-normal-api-methods]]
