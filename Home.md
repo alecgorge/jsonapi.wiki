@@ -16,3 +16,8 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 * [[Analyzing-the-jsonapi-request-and-response-format]]
 * [List of standard API methods](http://ramblingwood.com/minecraft/jsonapi/apidocs/)
 * [Documentation for the PHP SDK](http://ramblingwood.com/minecraft/jsonapi/phpsdkdocs/)
+
+##For other plugin developers
+You can integrate your plugin with JSONAPI! You can provide new streams and new API methods if JSONAPI is installed!
+* [[Integration-guide-for-streams]]
+* [[Integration-guide-for-normal-api-methods]]
