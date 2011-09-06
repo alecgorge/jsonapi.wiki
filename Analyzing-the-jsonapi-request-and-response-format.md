@@ -34,7 +34,7 @@ A standard API request is one where a request is made for data, and the data is 
 
 A standard API request looks like this:
 
-	/api/call/?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}
+	/api/call?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}
 	
 Every thing in curly braces in that URL is something you will need to change for each different API request. Let's analyze each one:
 
@@ -52,7 +52,7 @@ A stream API request is one where a request is made to "subscribe" to a particul
 
 A stream API request looks like this:
 
-	/api/subscribe/?source={sourceName}&key={key}
+	/api/subscribe?source={sourceName}&key={key}
 	
 Every thing in curly braces in that URL is something you will need to change for each different API request. Let's analyze each one:
 
