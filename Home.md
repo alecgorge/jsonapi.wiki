@@ -4,6 +4,13 @@ JSONAPI is a plugin for Bukkit that allows you to access data and other informat
 The documentation here uses PHP and the [corresponding PHP SDK](https://github.com/alecgorge/jsonapi/raw/master/sdk/php/JSONAPI.php) for the examples. If you wish to access JSONAPI from another language, you can look at the PHP SDK to see how it is done. Alternatively, if you just wish to read the API specs, read this page: 
 [[Analyzing-the-jsonapi-request-and-response-format]].
 
+##Tools
+* [mc_jsonapi for Node.js](https://github.com/Benja-gipsy-king/mc_jsonapi)
+* [PHP SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/php/JSONAPI.php)
+* [Javascript SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/js/jsonapi.js)
+* [Python SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/py/MinecraftApi.py)
+* [.NET SDK](https://github.com/alecgorge/jsonapi/tree/master/sdk/DotNet%203.5)
+
 ##Guides
 * [[How-to-use-the-standard-api-over-http]]
 * [[How-to-use-the-standard-api-over-a-socket-connection]]
