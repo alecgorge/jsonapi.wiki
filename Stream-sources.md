@@ -19,3 +19,10 @@ This source provides all player connections/disconnections. Output looks like th
 {"result":"success","source":"connections","success":{"time":1304481146,"player":"alecgorge","action":"connected"}}
 {"result":"success","source":"connections","success":{"time":1304481149,"player":"alecgorge","action":"disconnected"}}
 ```
+
+##lagmeter
+Only available if using [this version of the LagMeter plugin](https://github.com/Benja-gipsy-king/LagMeter). Provides server ticks-per-seconds, used and total memory. Output looks like this:
+
+```text
+{"result":"success","source":"lagmeter","success":{"tps": 19.99, "memoryUsed": 1073741824, "memoryTotal": 3221225472}}
+```
