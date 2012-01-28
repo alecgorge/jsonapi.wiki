@@ -33,13 +33,13 @@ class MyCoolPlugin extends JavaPlugin implements JSONAPICallHandler {
 	}
 	
 	public boolean willHandle(APIMethodName methodName) {
-		if(methodname.matches("ping")) {
+		if(methodName.matches("ping")) {
 			return true;
 		}
 	}
 	
 	public Object handle(APIMethodName methodName, Object[] args) {
-		if(methodname.matches("ping")) {
+		if(methodName.matches("ping")) {
 			return "pong";
 		}
 	}
