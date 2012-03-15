@@ -13,7 +13,7 @@ Here is is in Java (this assumes you have a method called `sha256` that creates 
 In both cases:
 
 * `username` needs to be a valid username that is in the server's `JSONAPIAuthentication.txt` in the `plugins/JSONAPI/` folder.
-* `methodNameOrSourceName` is the name of the method that you are trying to call. It can also be the name of the data source you are trying to subscribe to in the stream API.
+* `methodNameOrSourceName` is the name of the method that you are trying to call. It can also be the name of the data source you are trying to subscribe to in the stream API. This should be exactly the same as the `method` `GET` variable.If you are using the multiple API, then this should just be the JSON-encoded array of methods.
 * `password` is the corresponding password to `username`.
 * `salt` is the salt set in the server's `JSONAPI.properties` in the `plugins/JSONAPI` folder.
 
@@ -45,8 +45,10 @@ Every thing in curly braces in that URL is something you will need to change for
 You can use standard API requests in both a HTTP request and an open socket connection. See [[How to use the standard API over HTTP]] and [[How to use the standard API over a socket connection]] for more information.
 
 ###Multiple API request
-Exactly the same as a standard API request, but `method` is a JSON-encoded array of method names and `args` is a JSON-encoded array of arrays. Don't forget properly encoded both.
+Exactly the same as a standard API request, but `method` is a JSON-encoded array of method names and `args` is a JSON-encoded array of arrays. Don't forget properly encoded both. Also, make sure all requests go to `/api/call-multiple` not `/api/call`.
 
+	/api/call-multiple?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}
+	
 ###Stream API request
 A stream API request is one where a request is made to "subscribe" to a particular data source, and as new data is found on the server, another response line is sent back to the client.
 
