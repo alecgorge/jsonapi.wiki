@@ -47,7 +47,7 @@ You can use standard API requests in both a HTTP request and an open socket conn
 ###Multiple API request
 Exactly the same as a standard API request, but `method` is a JSON-encoded array of method names and `args` is a JSON-encoded array of arrays. Don't forget properly encoded both. Also, make sure all requests go to `/api/call-multiple` not `/api/call`.
 
-	/api/call-multiple?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}
+	/api/call-multiple?method={jsonEncodedArrayOfMethodNames}&args={jsonEncodedArrayOfArgs}&key={key}
 	
 ###Stream API request
 A stream API request is one where a request is made to "subscribe" to a particular data source, and as new data is found on the server, another response line is sent back to the client.
