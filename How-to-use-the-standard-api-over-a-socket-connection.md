@@ -6,4 +6,4 @@ The way the socket connection works is that every line sent to the server is tre
 
 	/api/call?method=....
 	
-The result of this call will be sent back to the client on one line.
+The result of this call will be sent back to the client on one line followed by `\r\n`.
