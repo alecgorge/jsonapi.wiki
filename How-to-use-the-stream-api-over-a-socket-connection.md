@@ -13,7 +13,7 @@ tcp_connection.on('line', function (line) {
     }
 })
 
-// note the \n at the end, it is very important!
+// note the \r\n at the end, it is very important!
 // this format is identical to a standard API request: [[Analyzing-the-jsonapi-request-and-response-format]] tcp_connection.write("/api/call?method=methodName&args=jsonEncodedAndRFC1738EncodedArgs&key=properKey\n")
 ```
 
