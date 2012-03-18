@@ -69,7 +69,7 @@ A stream API request looks like this:
 Every thing in curly braces in that URL is something you will need to change for each different API request. Let's analyze each one:
 
 * `{sourceName}` is the the name the data source you want to subscribe to. The only options right now are `chat`, `console` and `connections`.
-* `{key}` is a valid key for this method. (see above for more information on keys).
+* `{key}` is a valid key for this method (see below for more information on keys).
 
 You can use stream API requests in both a HTTP request and an open socket connection. See [[How to use the stream API over HTTP]] and [[How to use the stream API over a socket connection]] for more information.
 
