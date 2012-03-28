@@ -14,13 +14,14 @@ A standard API request is one where a request is made for data, and the data is 
 
 A standard API request looks like this:
 
-	/api/call?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}
+	/api/call?method={methodName}&args={jsonEncodedArrayOfArgs}&key={key}&tag={identifier}
 	
 Every thing in curly braces in that URL is something you will need to change for each different API request. Let's analyze each one:
 
 * `{methodName}` is the the name of the API method you wish to call. There is a list of the default ones built into JSONAPI are available [at this page](http://ramblingwood.com/minecraft/jsonapi/apidocs/). Some examples values are `getPlayerLimit`, `getPlayer` or `dynmap.getPort`.
 * `{jsonEncodedArrayOfArgs}` is a JSON encoded array of arguments for a particular method. Every argument listed on the [method API docs](http://ramblingwood.com/minecraft/jsonapi/apidocs/) is required. It is recommended to pass an empty array when there are no arguments. However, not utilizing the `args` GET variable is also acceptable. Do not forget to escape the JSON encoded result in accordance with RFC 3986. In PHP the [`rawurlencode`](http://php.net/manual/en/function.rawurlencode.php) function satisfies this. In JavaScript the escape() function seems to satisfy this. Example: `["hello","world"]` will convert to `%5B%22hello%22%2C%22world%22%5D`.
 * `{key}` is a valid key for this method (see below for more information on keys).
+* `{identifier}` and its `tag` argument are optional. The tag is a string and will be included in the response and can be used to identify a response. It comes in very handy if you have multiple handlers registered for only one socket connection.
 
 Here are some examples of valid URLs for the user `alecgorge` with the password `MySecret` and salt `pepper123`:
 
