@@ -21,7 +21,7 @@ import com.alecgorge.minecraft.jsonapi.dynamic.API_Method
 		// do stuff
 		return true;
 	}
-...
+```
 
 In this example, a new API method would be available at "test.methodName" with 1 String argument.
 
