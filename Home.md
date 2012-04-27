@@ -29,3 +29,4 @@ You can integrate your plugin with JSONAPI! You can provide new streams and new 
 
 * [[Integration-guide-for-streams]]
 * [[Integration-guide-for-normal-api-methods]]
+* [[Adding-an-API-method-through-an-annotation]]
