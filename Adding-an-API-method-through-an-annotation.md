@@ -9,7 +9,9 @@ You will need to put JSONAPI.jar as a library while compiling your plugin. This 
 
 ```java
 import com.alecgorge.minecraft.jsonapi.dynamic.API_Method
-
+...
+	// somewhere in this class (or even in another class, just change the `this` below to be the object instance
+	((JSONAPI)getServer().getPluginManager().getPlugin("JSONAPI")).getCaller().registerMethods(this);
 ...
 	@API_Method(
 		namespace = "test",
@@ -32,3 +34,5 @@ In addition to setting the namespace, and argumentDescriptions, several other th
 * `description`: You can attach a description to the method if you want to. However, there really is no point except for your own reference because this value is just thrown out later. `String`, *optional*
 * `returnDescription`: A description of what this value returns. The type of the return value is automatically determined. `String`, *optional*
 * `argumentDescriptions`: An array of descriptions, one String per argument. `String[]`, *optional*
+
+**Please note that your methods will not work without calling the registerMethods method on the Caller class!**
