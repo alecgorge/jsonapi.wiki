@@ -8,7 +8,10 @@ You will need to put JSONAPI.jar as a library while compiling your plugin. This 
 ## Example
 
 ```java
-import com.alecgorge.minecraft.jsonapi.dynamic.API_Method
+import com.alecgorge.minecraft.jsonapi.dynamic.API_Method;
+import com.alecgorge.minecraft.jsonapi.dynamic.JSONAPIMethodProvider;
+...
+class XYZ implements JSONAPIMethodProvider {
 ...
 	// somewhere in this class (or even in another class, just change the `this` below to be the object instance
 	((JSONAPI)getServer().getPluginManager().getPlugin("JSONAPI")).getCaller().registerMethods(this);
