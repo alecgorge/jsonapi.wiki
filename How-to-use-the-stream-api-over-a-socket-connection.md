@@ -22,7 +22,7 @@ Note that although the server will always send responses on one line, they may n
 Now to subscribe to a stream, you use the format as described by "Stream API request" on [[Analyzing-the-jsonapi-request-and-response-format]]
 
 ```text
-tcp_connection.write("/api/subscribe/?source={sourceName}&key={key}")
+tcp_connection.write("/api/subscribe?source={sourceName}&key={key}")
 ```
 
 Say you subscribe to the "console" source (to view more information on the different kinds of stream sources, visit [[Stream-sources]]). The last 50 lines that fall under that event will be sent to you as soon as you subscribe. This is so you can view a history in addition to real-time events. Everytime something is printed to the console, a line will be written to the TCP socket as a JSON message.
