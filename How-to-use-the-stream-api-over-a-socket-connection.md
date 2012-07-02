@@ -14,7 +14,7 @@ tcp_connection.on('line', function (line) {
 })
 
 // note the \r\n at the end, it is very important!
-// this format is identical to a standard API request: [[Analyzing-the-jsonapi-request-and-response-format]] tcp_connection.write("/api/call?method=methodName&args=jsonEncodedAndRFC1738EncodedArgs&key=properKey\n")
+// this format is identical to a standard API request: [[Analyzing-the-jsonapi-request-and-response-format]] tcp_connection.write("/api/call?method=methodName&args=jsonEncodedAndRFC1738EncodedArgs&key=properKey&show_previous=trueOrFalse\n")
 ```
 
 Note that although the server will always send responses on one line, they may not be in the same order that you called the methods in.
@@ -22,10 +22,10 @@ Note that although the server will always send responses on one line, they may n
 Now to subscribe to a stream, you use the format as described by "Stream API request" on [[Analyzing-the-jsonapi-request-and-response-format]]
 
 ```text
-tcp_connection.write("/api/subscribe?source={sourceName}&key={key}")
+tcp_connection.write("/api/subscribe?source={sourceName}&key={key}&show_previous={true|false}")
 ```
 
-Say you subscribe to the "console" source (to view more information on the different kinds of stream sources, visit [[Stream-sources]]). The last 50 lines that fall under that event will be sent to you as soon as you subscribe. This is so you can view a history in addition to real-time events. Everytime something is printed to the console, a line will be written to the TCP socket as a JSON message.
+Say you subscribe to the "console" source (to view more information on the different kinds of stream sources, visit [[Stream-sources]]). The last 50 lines (unless you specify `show_previous=false`) that fall under that event will be sent to you as soon as you subscribe. This is so you can view a history in addition to real-time events. Everytime something is printed to the console, a line will be written to the TCP socket as a JSON message.
 
 You can also stream over HTTP, but you can only make 1 stream subscription. To see a very simple example try this (the output will be the same on a TCP socket, the key generated is for the username "admin", the password "demo" and a salt of "". *Also notice that the port is 20059, not 20060 because this is on the HTTP server not the socket server*):
 
