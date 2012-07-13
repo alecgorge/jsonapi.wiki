@@ -24,7 +24,9 @@ You now need to make 2 classes: one to represent your new stream and one to repr
 
 ```java
 class SampleStream extends JSONAPIStream {
-
+    public SampleStream(String name) {
+        super(name);
+    }
 }
 
 class SampleMessage extends JSONAPIStreamMessage {
