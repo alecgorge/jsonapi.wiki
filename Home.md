@@ -10,6 +10,7 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 * [Javascript SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/js/jsonapi.js)
 * [Python SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/py/MinecraftApi.py)
 * [.NET SDK](https://github.com/alecgorge/jsonapi/tree/master/sdk/DotNet%203.5)
+* [[Automatically-pushing-stream-information-to-a-web-page]]
 
 ##Guides
 * [[How-to-use-the-standard-api-over-http]]
