@@ -27,7 +27,7 @@ tcp_connection.write("/api/subscribe?source={sourceName}&key={key}&show_previous
 
 Say you subscribe to the "console" source (to view more information on the different kinds of stream sources, visit [[Stream-sources]]). The last 50 lines (unless you specify `show_previous=false`) that fall under that event will be sent to you as soon as you subscribe. This is so you can view a history in addition to real-time events. Everytime something is printed to the console, a line will be written to the TCP socket as a JSON message.
 
-You can also stream over HTTP, but you can only make 1 stream subscription. To see a very simple example try this (the output will be the same on a TCP socket, the key generated is for the username "admin", the password "demo" and a salt of "". *Also notice that the port is 20059, not 20060 because this is on the HTTP server not the socket server*):
+You can also stream over HTTP, but you can only make 1 stream subscription. To see a very simple example try this (the output will be the same on a TCP socket, the key generated is for the username "admin", the password "demo" and a salt of "". *(Also notice that the port is 20059, not 20060 because this is on the HTTP server not the socket server*):
 
 ```text
 $ curl -i "http://localhost:20059/api/subscribe?source=console&key=ebe26c33022316dc838c4320aee154cc8bdd611d78727090bebe38bd8f4aadc7"
