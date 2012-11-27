@@ -58,17 +58,18 @@ If the text before the first period is "Plugins" then the instance of plugin wit
 If you want to add JSONAPI methods to your plugins, you can simply call the `registerMethod` or `registerMethods` method on the JSONAPI instance.
 
 For example (server is an instance of Server):
-```json
-server.getPluginManager().getPlugin("JSONAPI").registerMethods("{" + 
-"	\"name\": \"nameOfTheMethod\"," + 
-"	\"desc\": \"Useful description\"," + 
-"	\"call\": \"Plugins.nameOfPluginToDependOn.pluginInstanceMethod(0,1,2,3)\"," + 
-"	\"returns\": [\"boolean or String or int or Object or Array\", \"Description of what will be returned.\"]," + 
-"	\"args\": [" + 
-"		[\"argumentType\", \"Argument description (matches with arg 0 in the call)\"]," + 
-"		[\"argumentType\", \"Argument description (matches with arg 1 in the call)\"]," + 
-"		[\"argumentType\", \"Argument description (matches with arg 2 in the call)\"]," + 
-"		[\"argumentType\", \"Argument description (matches with arg 3 in the call)\"]" + 
-"	]" + 
-"}");
-```
+    
+    server.getPluginManager().getPlugin("JSONAPI").registerMethods("{" + 
+    "   \"name\": \"nameOfTheMethod\"," + 
+    "   \"desc\": \"Useful description\"," + 
+    "   \"call\": \"Plugins.nameOfPluginToDependOn.pluginInstanceMethod(0,1,2,3)\"," + 
+    "   \"returns\": [" +
+    "       \"boolean or String or int or Object or Array\"," +
+    "       \"Description of what will be returned.\"]," + 
+    "   \"args\": [" + 
+    "       [\"argumentType\", \"Argument description (matches with arg 0 in the call)\"]," + 
+    "       [\"argumentType\", \"Argument description (matches with arg 1 in the call)\"]," + 
+    "       [\"argumentType\", \"Argument description (matches with arg 2 in the call)\"]," + 
+    "       [\"argumentType\", \"Argument description (matches with arg 3 in the call)\"]" + 
+    "   ]" + 
+    "}");
