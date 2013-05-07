@@ -5,7 +5,6 @@ The documentation here uses PHP and the [corresponding PHP SDK](https://github.c
 [[Analyzing-the-jsonapi-request-and-response-format]].
 
 ##Tools
-* [mc_jsonapi for Node.js](https://github.com/Benja-gipsy-king/mc_jsonapi)
 * [PHP SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/php/JSONAPI.php)
 * [Javascript SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/js/jsonapi.js)
 * [Python SDK](https://raw.github.com/alecgorge/jsonapi/master/sdk/py/MinecraftApi.py)
