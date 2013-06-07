@@ -1,4 +1,4 @@
-```
+```yaml
 # API methods on the method-whitelist will be able to called without any sort of authentication
 method-whitelist:
 - getPlayerLimit
