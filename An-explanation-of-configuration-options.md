@@ -5,10 +5,8 @@ method-whitelist:
 - getPlayerLimit
 - dynmap.getPort
 
-# all valid usernames and passwords are stored
-# under the login key. they are in the format username: password
-logins:
-    usernameGoesHere: passwordGoesHere
+# NOTE: LOGINS ARE NOW IN users.yml FILE!
+
 options:
     # this is how long JSONAPI will wait after starting up
     # before it attempts to load any API methods and thus how
