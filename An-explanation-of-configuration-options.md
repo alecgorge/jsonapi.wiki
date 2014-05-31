@@ -14,6 +14,10 @@ options:
     # party plugins the API methods depend on are loaded
     startup-delay: 2000
 
+    # this is the IP address that JSONAPI should bind to. 
+    # By default, JSONAPI binds to all addresses.
+    bind-address: 0.0.0.0
+
     # this is the port that JSONAPI uses for communication.
     # The 2 ports above the setting are used for the socket
     # server and the WebSocket server.
