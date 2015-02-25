@@ -90,7 +90,7 @@ This format means that there is a different key for each different API method. W
 
 Here are some examples of valid keys for the user `alecgorge` with the password `MySecret` and salt `pepper123`:
 
-	getBukkitVersion -> alecgorgegetBukkitVersionMySecretpepper123 -> 1d4034ddbda9189ae2175ab929012ba8a7bba7c7121497a1a0eb122c572f8de8
+	getBukkitVersion -> alecgorgegetBukkitVersionMySecretpepper123 -> b97162cc3ec6d230d196b7f5950dc2dcb2877947ddbc2db7268f8e0ebf797a1e
 	saveMap          -> alecgorgesaveMapMySecretpepper123          -> 37db859d3d23d3affcabdc72ec66d34cda8dea58ee0e0dc7bce8fa9af4ac2db2
 	reloadServer     -> alecgorgereloadServerMySecretpepper123     -> 858eef1c1591a2a5c3f156b92cb60948d65c1ed5867a4cc0100d57897f8fb572
 	
